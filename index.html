@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/forside.css">
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site</title>
+</head>
+
+<body id="frontpage">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> Miniature Emergency Agency (MEA)</a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Oplysninger</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="frontpage-main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-icon">
+          <img src="images/Asset 3.svg" alt="Ikon af menneske der skrumper">
+        </div>
+
+        <div class="hero-text">
+          <h1>MENNESKER SKRUMPER<br>UDEN GRUND!</h1>
+          <p>Her får du oplysninger om<br>overlevelse og hjælp.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Indhold -->
+    <section class="frontpage-grid">
+      <!-- Venstre kolonne -->
+      <div>
+
+
+        <div class="info-column">
+
+          <article class="info-card">
+            <div class="info-card-image">
+              <img src="images/Lille mand.png" alt="Lille person ved stor bog">
+            </div>
+
+            <div class="info-card-text">
+              <h2>INFORMATIONER</h2>
+              <p>
+                Er du i tvivl om hvad du skal gøre og hvad du skal tage højde for,
+                i forhold til overlevelse?
+              </p>
+              <a href="instruction.html" class="card-button">Se mere <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card-image">
+              <img src="images/bekymret kvinde.png" alt="Kvinde ser på miniature person">
+            </div>
+
+            <div class="info-card-text">
+              <h2>INBERETNING AF SKRUMPNING</h2>
+              <a href="register.html" class="card-button">Indberet <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card-image">
+              <img src="images/Forskere.png" alt="Forskere ved skærm">
+            </div>
+
+            <div class="info-card-text">
+              <h2>YDERLIGERE OPLYSNINGER</h2>
+              <p>
+                Vil du vide mere om dette, kan du læse mere på forskernes hjemmeside
+              </p>
+              <a href="#" class="card-button">Se mere <span>→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Højre kolonne -->
+        <aside class="news-column">
+          <div class="news-wrapper">
+            <div class="news-header">
+              <h2>BREAKING NEWS</h2>
+            </div>
+
+            <article class="news-card news-card-dark">
+              <h3>Eksperts forklaring på hvorfor EK’s lærer er skrumpet</h3>
+              <p>Det er svært at sige, men vi ser en tendens i EK’s kantine ...</p>
+              <button popovertarget="news-popover">Læs mere →</button>
+
+
+              <div id="news-popover" popover>
+                <button popovertarget="news-popover">Luk</button>
+                <p>Flere elever på EK har undret sig over, at en af skolens lærere tilsyneladende er blevet mindre over
+                  de seneste uger. Nu giver en ekspert sit bud på det mystiske fænomen.</p>
+                <p>“Det er svært at sige præcist, men vi ser en tendens i EK’s kantine, hvor kost og portionsstørrelser
+                  muligvis spiller en rolle,” forklarer en ernæringsspecialist.</p>
+                <p>Skolens ledelse afviser dog, at der skulle være noget usædvanligt ved kantinens mad, men erkender, at
+                  flere har bemærket ændringer i lærerens fremtoning. Der arbejdes nu på at finde en mere videnskabelig
+                  forklaring.</p>
+              </div>
+            </article>
+
+            <div></div>
+
+            <article class="news-card news-card-light">
+              <h3>“HJÆLP!!!! MIN KAT HAR SPIST MIN FÆTTER”</h3>
+              <button popovertarget="news-popover">Læs mere →</button>
+
+              <div id="news-popover-2" popover>
+                <button popovertarget="news-popover">Luk</button>
+                <h3>Fætter spist af kat</h3>
+                <p>En usædvanlig og chokerende hændelse har rystet en lokal familie i weekenden. Ifølge familiens egen
+                  forklaring skulle en tilsyneladende helt almindelig huskat pludselig have “spist” en af deres
+                  slægtninge.</p>
+                <p>“Vi troede først, det var en joke,” fortæller et familiemedlem. “Men vores fætter var væk, og katten
+                  opførte sig… mærkeligt.”</p>
+                <p>Eksperter understreger dog, at der sandsynligvis er tale om en misforståelse. Katte kan ikke fysisk
+                  spise et helt menneske, men kan i sjældne tilfælde bide i eller skade mindre kropsdele. Politiet
+                  undersøger nu sagen nærmere for at afklare, hvad der reelt er sket.</p>
+              </div>
+            </article>
+
+            <article class="news-card news-card-dark">
+              <h3>Flere ældre mener at det ikke kun er mennesker der skrumper.</h3>
+              <p>Pernille fra Hørsholm, mener at ...</p>
+              <div class="news-image">
+                <img src="images/Ældre dame.png" alt="Ældre kvinde interview">
+              </div>
+              <details>
+                <summary class="news-button.yellow">Læs mere <span>→</span></summary>
+                <p>Eksperter understreger dog, at der sandsynligvis er tale om en misforståelse. Katte kan ikke fysisk
+                  spise et helt menneske, men kan i sjældne tilfælde bide i eller skade mindre kropsdele. Politiet
+                  undersøger nu sagen nærmere for at afklare, hvad der reelt er sket.</p>
+              </details>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+
+</html>
+
+<!-- Header sektion med logo -->
+
+<!-- Sektion med artikler -->
+
+<!-- Sektion med breaking news -->
+
+Sektion med accordion

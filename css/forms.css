@@ -1,0 +1,102 @@
+/* UPDATE */
+
+#form-section,
+#form-summary {
+  background-color: #fff;
+}
+
+form {
+  accent-color: #5000ca;
+}
+input {
+  border: 1px solid #ccc;
+  padding: 0.25rlh;
+  border-radius: 6px;
+  box-shadow: 0px 1px 2px #0001;
+}
+button {
+  border: 1px solid #000;
+  background: #000;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.25rlh 0.5rlh;
+  cursor: pointer;
+}
+.error-message {
+  color: darkred;
+}
+
+form {
+  display: grid;
+  gap: 1lh;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.3rlh;
+}
+
+label:has(input) {
+  display: flex;
+  align-items: center;
+  gap: 0.25rlh;
+  justify-self: start;
+}
+
+:focus-visible {
+  outline: 2px solid black;
+  outline-offset: 1px;
+}
+
+button:hover {
+  background: red;
+  justify-self: start;
+}
+
+button:active {
+  scale: 0.98;
+}
+
+.error-message {
+  display: block;
+}
+
+.form-group:has(:required) {
+  label::after {
+    content: " *";
+    color: red;
+  }
+}
+
+.form-group:has(:user-invalid) {
+  input {
+    outline: 2px solid red;
+  }
+}
+.form-group:has(:user-valid) {
+  input {
+    outline: 2px solid green;
+  }
+}
+
+main {
+  display: grid;
+  gap: 2rlh;
+  @media (min-width: 600px) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+section {
+  display: grid;
+  gap: 1rlh;
+  align-content: start;
+}
+
+.output div {
+  background: #f5f5f5;
+  padding: 1rlh;
+  border-radius: 6px;
+  display: grid;
+  gap: 0.5rlh;
+}

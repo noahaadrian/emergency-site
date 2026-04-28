@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> Miniature Emergency Agency (MEA)</a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Oplysninger</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>INDBERET</h1>
+    <section id="form-section">
+      <article id="form-info">
+        <h2>Indrapportér skrumpning</h2>
+        <p>Har en person i nærheden ændret størrelse? </br> Udfyld formularen nedenfor, så vi kan hjælpe dig hurtigst
+          muligt.</p>
+      </article>
+
+      <!-- UPDATE -->
+      <form id="webform" aria-label="Sign up form">
+        <div class="form-group">
+          <label for="fulde_navn">Fulde navn</label>
+          <input type="text" id="fulde_navn" name="fulde_navn" aria-describedby="fnavn-error" required />
+          <p class="error-message" id="fnavn-error">Please enter a value</p>
+        </div>
+
+        <!-- DROPDOWN UPDATE -->
+        <div class="form-group">
+          <label for="størrelse">Nuværende størrelse</label>
+          <select id="størrelse" name="størrelse" aria-describedby="størrelse-error" required>
+            <option value="">Vælg en størrelse</option>
+            <option value="under-5-cm">Under 5 cm</option>
+            <option value="5-15-cm">5-15 cm</option>
+            <option value="15-30-cm">15-30 cm</option>
+            <option value="ukendt">Ukendt</option>
+          </select>
+          <p id="størrelse-error" class="error-message">Please enter a value</p>
+        </div>
+
+        <div class="form-group">
+          <fieldset>
+            <legend>
+              Bevidsthedstilstand
+            </legend>
+
+            <label for="conscious">
+              <input type="radio" id="conscious" name="tilstand" value="conscious" aria-describedby="tilstand-error"
+                required>
+              Bevidst
+            </label>
+
+            <label for="confused">
+              <input type="radio" name="tilstand" id="confused" value="confused" aria-describedby="tilstand-error">
+              Forvirret
+            </label>
+
+            <label for="unconscious">
+              <input type="radio" id="unconscious" name="tilstand" value="unconscious"
+                aria-describedby="tilstand-error">
+              Ubevidst
+            </label>
+          </fieldset>
+          <p id="tilstand-error" class="error-message">Please enter a value</p>
+        </div>
+
+        <div class="form-group">
+          <label for="lokation">Hvor befinder personen sig?</label>
+          <input type="text" id="lokation" name="lokation" aria-describedby="lokation-error" required>
+          <p id="lokation-error" class="error-message">Please enter a value</p>
+        </div>
+
+
+        <div class="form-group">
+          <fieldset>
+            <legend>
+              Miljø
+            </legend>
+            <div>
+              <input type="checkbox" id="miljø-indendørs" name="miljø" value="indendørs"
+                aria-describedby="miljø-error" />
+              <label for="miljø-indendørs">Indendørs</label>
+            </div>
+
+            <div>
+              <input type="checkbox" id="miljø-udendørs" name="miljø" value="udendørs" aria-describedby="miljø-error" />
+              <label for="miljø-udendørs">Udendørs</label>
+            </div>
+
+            <div>
+              <input type="checkbox" id="miljø-dyr" name="miljø" value="dyr" aria-describedby="miljø-error" />
+              <label for="miljø-dyr">Tæt på dyr</label>
+            </div>
+
+            <div>
+              <input type="checkbox" id="miljø-vand" name="miljø" value="vand" aria-describedby="miljø-error" />
+              <label for="miljø-vand">Tæt på vand</label>
+            </div>
+
+            <div>
+              <input type="checkbox" id="miljø-elektronik" name="miljø" value="elektronik"
+                aria-describedby="miljø-error" />
+              <label for="miljø-elektronik">Tæt på elektronik</label>
+            </div>
+          </fieldset>
+          <p id="miljø-error" class="error-message">Please enter a value</p>
+        </div>
+
+        <div class="form-group">
+          <fieldset>
+            <legend>
+              Er der umiddelbar fare?
+            </legend>
+            <label for="fare-ja">
+              <input type="radio" name="fare" id="fare-ja" value="ja" aria-describedby="fare-error">
+              Ja
+            </label>
+
+            <label for="fare-nej">
+              <input type="radio" name="fare" id="fare-nej" value="nej" aria-describedby="fare-error">
+              Nej
+            </label>
+
+            <label for="fare-usikker">
+              <input type="radio" name="fare" id="fare-usikker" value="usikker" aria-describedby="fare-error">
+              Usikker
+            </label>
+          </fieldset>
+          <p id="fare-error" class="error-message">Please enter a value</p>
+        </div>
+
+        <div class="form-group">
+          <fieldset>
+            <legend>Hvilke trusler er tilstede?</legend>
+            <div>
+              <input type="checkbox" id="trussel-aktivitet" name="trusler" value="aktivitet"
+                aria-describedby="trusler-error" />
+              <label for="trussel-aktivitet">Menneskelig aktivitet (Støvsuger, trafik osv.)</label>
+            </div>
+
+            <div>
+              <input type="checkbox" id="trussel-dyr" name="trusler" value="dyr" aria-describedby="trusler-error" />
+              <label for="trussel-dyr">Tæt på dyr</label>
+            </div>
+
+            <div>
+              <input type="checkbox" id="trussel-vind" name="trusler" value="vind" aria-describedby="trusler-error" />
+              <label for="trussel-vind">Vind/luftstrømme</label>
+            </div>
+
+            <div>
+              <input type="checkbox" id="trussel-objekter" name="trusler" value="objekter"
+                aria-describedby="trusler-error" />
+              <label for="trussel-objekter">Små objekter (Støv, vandråber osv.)</label>
+            </div>
+
+            <div>
+              <input type="checkbox" id="trussel-andet" name="trusler" value="andet" aria-describedby="trusler-error" />
+              <label for="trussel-andet">Andet</label>
+            </div>
+          </fieldset>
+          <p id="trusler-error" class="error-message">Please enter a value</p>
+        </div>
+
+        <!-- RADIO -->
+        <div>
+          <fieldset class="form-group">
+            <legend>
+              Har du flyttet personen?
+            </legend>
+            <label for="flyttet-ja">
+              <input type="radio" name="flyttet" id="flyttet-ja" value="ja" aria-describedby="flyttet-error">
+              Ja
+            </label>
+
+            <label for="flyttet-nej">
+              <input type="radio" name="flyttet" id="flyttet-nej" value="nej" aria-describedby="flyttet-error">
+              Nej
+            </label>
+          </fieldset>
+          <p id="flyttet-error" class="error-message">Please enter a value</p>
+
+          <div class="form-group">
+            <label for="accept_terms">
+              <input type="checkbox" id="accept_terms" name="accept_terms" value="yes" aria-describedby="terms-error"
+                required />
+              Accept terms
+            </label>
+          </div>
+          <p class="error-message" id="terms-error">Please tick the box</p>
+        </div>
+
+        <button>Indberet</button>
+      </form>
+    </section>
+
+    <section id="form-summary">
+      <h2>Summary</h2>
+      <article>
+        <p class="placeholder">Opsummering</p>
+        <div>
+          <p>
+            Fulde navn:
+            <span id="fnavn_output"></span>
+          </p>
+          <p>
+            Størrelse:
+            <span id="størrelse_output"></span>
+          </p>
+          <p>
+            Bevidsthedstilstand:
+            <span id="tilstand_output"></span>
+          </p>
+          <p>
+            Lokation:
+            <span id="lokation_output"></span>
+          </p>
+          <p>
+            Miljø:
+            <span id="miljø_output"></span>
+          </p>
+          <p>
+            Fare:
+            <span id="fare_output"></span>
+          </p>
+          <p>
+            Trusler:
+            <span id="trusler_output"></span>
+          </p>
+          <p>
+            Er personen flyttet:
+            <span id="flyttet_output"></span>
+          </p>
+          <p>
+            Terms accepteret:
+            <span id="terms_output"></span>
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+
+</html>
